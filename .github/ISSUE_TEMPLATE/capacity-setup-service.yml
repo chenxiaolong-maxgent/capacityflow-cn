@@ -1,0 +1,42 @@
+name: 登记项目产能系统配置
+description: 登记 ¥99 起的容量口径、阶段、任务与预警规则配置服务
+title: "[定制] 项目产能系统配置"
+labels: ["service"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        服务包含容量口径、项目阶段、任务分类、预警阈值与启动示例的配置，¥99 起。
+
+        这里只登记公开、非敏感的业务类型。不要填写真实客户、合同、预算、项目内容或联系方式。
+  - type: dropdown
+    id: business
+    attributes:
+      label: 你的服务类型
+      options:
+        - 网站 / 产品
+        - 品牌 / 设计
+        - 内容 / 运营
+        - 咨询 / 顾问
+        - 摄影 / 视频
+        - 其他
+    validations:
+      required: true
+  - type: dropdown
+    id: need
+    attributes:
+      label: 当前最需要配置的部分
+      options:
+        - 每周可用工时与缓冲
+        - 项目阶段与风险阈值
+        - 任务分类与工时口径
+        - 完整 13 周排期启动
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 隐私确认
+      options:
+        - label: 我不会在公开工单中填写真实客户或项目敏感信息
+          required: true

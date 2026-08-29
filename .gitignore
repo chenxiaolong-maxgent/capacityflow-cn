@@ -1,0 +1,22 @@
+# dependencies and framework output
+/node_modules
+/.next/
+/.vinext/
+/out/
+/dist/
+/.wrangler/
+
+# generated and private delivery files
+/public-dist/
+/deliverables/
+/outputs/
+/qa/
+/sheet-work/
+/work/
+*.tar.gz
+
+# local files
+.DS_Store
+.env*
+next-env.d.ts
+npm-debug.log*
